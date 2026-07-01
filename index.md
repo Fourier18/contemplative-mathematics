@@ -5,9 +5,9 @@ description: A curated starting library for serious-curious readers approaching 
 
 # Resources for Sacred Geometry and Contemplative Mathematics
 
-The list below is opinionated. It favors primary sources, serious scholarship, and teachers who can hold both the mathematical rigor and the metaphysical stakes without collapsing one into the other. Newcomers can start anywhere; the books and video channels are the gentlest entry points, the dissertations and papers reward patience.
+The list below favors primary sources, serious scholarship, and teachers who can hold both the mathematical rigor and the metaphysical stakes without collapsing one into the other. Newcomers can start anywhere; the books and video channels are the gentlest entry points, the dissertations and papers reward patience.
 
-> *Maintained by JMZ — see bio at the bottom of the page. Originally compiled for a 2024 workshop at the Meeting of the Collective Mind in Hudson, Florida, and kept updated since.*
+> *Maintained by JMZ — see bio at the bottom of the page. Originally compiled for a 2024 workshop at the Meeting of the Collective Mind in Hudson, Florida, and kept updated since. LINKS ARE NOT MONETIZED!*
 
 ---
 
