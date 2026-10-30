@@ -7,15 +7,7 @@ description: A curated starting library for serious-curious readers approaching 
 
 The list below favors primary sources, serious scholarship, and teachers who can hold both the mathematical rigor and the metaphysical stakes without collapsing one into the other. Newcomers can start anywhere; the books and video channels are the gentlest entry points, the dissertations and papers reward patience.
 
-> *Maintained by JMZ — see bio at the bottom of the page. Originally compiled for a 2024 workshop at the Meeting of the Collective Mind in Hudson, Florida, and kept updated since. LINKS ARE NOT MONETIZED!*
-
----
-
-## If you only read one thing
-
-- **Total beginner:** Schneider, *A Beginner's Guide to Constructing the Universe.*
-- **Want the classical framing:** Martineau et al., *Quadrivium.*
-- **Here for Dee specifically:** the *Monas Hieroglyphica* in the Burns/Turner translation, with JMZ's MA thesis as a reading companion.
+> *Originally compiled by JMZ for a 2024 workshop at the Meeting of the Collective Mind in Hudson, Florida. Links not monetized*
 
 ---
 
@@ -134,7 +126,7 @@ A rare bridge between contemplative studies and mathematics-education research. 
 
 ## About
 
-Joshua is an aspiring artist, musician, and amateur mathematician. He holds an associate degree in Health Sciences and a master's degree in Humanities and Cultural Studies, with thesis work on the sacred geometry of the *Monas Hieroglyphica* (1564) of Elizabethan polymath and astrologer John Dee. He has also been an aspirant unto the A∴A∴, a mystical and magical training program of *Thelema Theurgia*, since 1993.
+Joshua (JMZ) is an aspiring artist, musician, and amateur mathematician. He holds an associate degree in Health Sciences and a master's degree in Humanities and Cultural Studies, with thesis work on the sacred geometry of the *Monas Hieroglyphica* (1564) of Elizabethan polymath and astrologer John Dee. He has also been an aspirant unto the A∴A∴, a mystical and magical training program of *Thelema Theurgia*, since 1993.
 
 - Facebook: [/Fractalfolios](https://www.facebook.com/Fractalfolios)
 - Instagram: [@zoshua_93](https://www.instagram.com/zoshua_93/)
